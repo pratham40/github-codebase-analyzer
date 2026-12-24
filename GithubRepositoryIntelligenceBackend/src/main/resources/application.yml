@@ -1,0 +1,37 @@
+spring:
+  config:
+    import:
+      - optional:file:./GithubRepositoryIntelligenceBackend/.env[.properties]
+      - optional:file:./.env[.properties]
+
+  application:
+    name: repo-intel
+
+  ai:
+    model:
+      chat: none
+
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: false
+
+server:
+  port: 8080
+
+github:
+  api:
+    base-url: https://api.github.com
+    token: ${GITHUB_TOKEN:}
