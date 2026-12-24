@@ -6,5 +6,6 @@ public enum RepositoryStatus {
     IMPORTED,
     PROCESSING,
     INDEXED,
-    FAILED
+    FAILED,
+    INGESTED
 }
