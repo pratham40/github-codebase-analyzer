@@ -35,3 +35,8 @@ github:
   api:
     base-url: https://api.github.com
     token: ${GITHUB_TOKEN:}
+
+app:
+  chunking:
+    chunk-size: 100
+    overlap: 10
